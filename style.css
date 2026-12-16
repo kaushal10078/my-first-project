@@ -102,3 +102,15 @@ button {
         font-size: 20px;
     }
 }
+#contact a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    background-color: #1d4ed8;
+}
