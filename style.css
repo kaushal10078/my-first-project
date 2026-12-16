@@ -79,4 +79,26 @@ button {
 .dark-mode section {
     background-color: #252525;
 }
+@media screen and (max-width: 600px) {
+    header {
+        padding: 30px 15px;
+    }
 
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
